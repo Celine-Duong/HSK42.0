@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HSK 4 · 20 bài</title>
+<link rel="icon" href="shared/gau/chao.png">
+<style>
+@font-face{font-family:"VN";src:url(shared/fonts/NotoSans.ttf);font-weight:100 900}
+@font-face{font-family:"Kai";src:url(shared/fonts/wenkai.ttf)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#54426F;overflow:hidden;width:100vw;height:100vh;font-family:VN,system-ui,sans-serif;color:#3F3358}
+#stage{position:absolute;left:50%;top:50%;width:1600px;height:900px;transform-origin:center;background:linear-gradient(#FFF7F5,#F8DAE9);overflow:hidden}
+.zh{font-family:Kai,serif;font-weight:400}
+header{height:112px;display:flex;align-items:center;justify-content:space-between;padding:0 28px;background:linear-gradient(100deg,#E0BBE4,#FEC8D8 52%,#B9D6F3)}
+header .logo{height:82px;background:#fff;border-radius:20px;padding:6px 12px}
+.title{position:absolute;left:50%;transform:translateX(-50%);text-align:center;white-space:nowrap}
+.title h1{font:400 58px/1.1 Kai,serif;color:#5E4483;-webkit-text-stroke:1.8px #5E4483;letter-spacing:3px}
+.title small{font-size:16px;font-weight:800;color:#5E4483}
+#fs{border:0;border-radius:15px;background:#fff;font:700 15px VN,sans-serif;color:inherit;padding:10px 16px;cursor:pointer;box-shadow:0 3px 10px rgba(95,74,126,.12)}
+main{position:absolute;left:28px;right:28px;top:116px;bottom:68px;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(4,1fr);gap:14px}
+.card{position:relative;display:grid;grid-template-columns:66px 1fr;grid-template-rows:auto 1fr auto auto;column-gap:12px;align-items:center;background:#fff;border-radius:20px;padding:10px 14px 10px 12px;text-decoration:none;color:inherit;border-top:7px solid var(--c);box-shadow:0 6px 16px rgba(95,74,126,.1);transition:transform .15s,box-shadow .15s;min-height:0}
+.no{grid-column:1/3;font-size:13px;font-weight:800;color:var(--c)}
+.art{grid-row:2/5;width:66px;height:92px;border-radius:14px;background:color-mix(in srgb,var(--c) 13%,#fff);display:grid;place-items:center;overflow:hidden}
+.art img{width:100%;height:100%;object-fit:contain}
+.art i{font:400 38px Kai,serif;color:var(--c)}
+.card b{align-self:end;font-size:25px;line-height:1.25}
+.card .py{font-size:12.5px;font-weight:600;color:#7A6C93;line-height:1.3}
+.card em{justify-self:start;font-style:normal;font-size:12px;font-weight:800;border-radius:10px;padding:2px 10px;background:var(--c);color:#fff;margin-top:3px}
+a.card:hover,a.card:focus-visible{transform:translateY(-5px);box-shadow:0 14px 26px rgba(95,74,126,.2);outline:3px solid var(--c)}
+.soon em{background:#F1E8D9;color:#8A7A92}.soon{border-top-color:color-mix(in srgb,var(--c) 40%,#fff)}
+footer{position:absolute;left:0;right:0;bottom:0;height:54px;background:#fff;display:flex;align-items:center;gap:30px;padding:0 28px;font-size:16px;font-weight:800;color:#5E5078}
+footer b{color:#A9508B}
+</style>
+</head>
+<body>
+<div id="stage">
+<header><img class="logo" src="shared/img/logo.png" alt="Nhật Anh Chinese">
+<div class="title"><h1>HSK4 标准教程</h1><small>20 bài giảng tương tác · Tập thượng (1–10) · Tập hạ (11–20)</small></div>
+<button id="fs">Toàn màn hình</button></header>
+<main>
+<a class="card" href="bai01/index.html" style="--c:#B86C9F"><span class="no">第 1 课</span><div class="art"><img src="bai01/media/img/cover.png" alt=""></div><b class="zh">简单的爱情</b><span class="py">Jiǎndān de àiqíng</span><em>Vào học</em></a>
+<a class="card" href="bai02/index.html" style="--c:#7E66A6"><span class="no">第 2 课</span><div class="art"><img src="bai02/media/img/cover.png" alt=""></div><b class="zh">真正的朋友</b><span class="py">Zhēnzhèng de péngyou</span><em>Vào học</em></a>
+<a class="card" href="bai03/index.html" style="--c:#5E8CC7"><span class="no">第 3 课</span><div class="art"><img src="bai03/media/img/cover.png" alt=""></div><b class="zh">经理对我印象不错</b><span class="py">Jīnglǐ duì wǒ yìnxiàng búcuò</span><em>Vào học</em></a>
+<a class="card" href="bai04/index.html" style="--c:#C9739A"><span class="no">第 4 课</span><div class="art"><img src="bai04/media/img/cover.png" alt=""></div><b class="zh">不要太着急赚钱</b><span class="py">Búyào tài zháojí zhuàn qián</span><em>Vào học</em></a>
+<a class="card" href="bai05/index.html" style="--c:#957DAD"><span class="no">第 5 课</span><div class="art"><img src="bai05/media/img/cover.png" alt=""></div><b class="zh">只买对的，不买贵的</b><span class="py">Zhǐ mǎi duì de, bù mǎi guì de</span><em>Vào học</em></a>
+<a class="card" href="bai06/index.html" style="--c:#B86C9F"><span class="no">第 6 课</span><div class="art"><img src="bai06/media/img/cover.png" alt=""></div><b class="zh">一分钱一分货</b><span class="py">Yì fēn qián yì fēn huò</span><em>Vào học</em></a>
+<a class="card" href="bai07/index.html" style="--c:#7E66A6"><span class="no">第 7 课</span><div class="art"><img src="bai07/media/img/cover.png" alt=""></div><b class="zh">最好的医生是自己</b><span class="py">Zuì hǎo de yīshēng shì zìjǐ</span><em>Vào học</em></a>
+<a class="card" href="bai08/index.html" style="--c:#5E8CC7"><span class="no">第 8 课</span><div class="art"><img src="bai08/media/img/cover.png" alt=""></div><b class="zh">生活中不缺少美</b><span class="py">Shēnghuó zhōng bù quēshǎo měi</span><em>Vào học</em></a>
+<a class="card" href="bai09/index.html" style="--c:#C9739A"><span class="no">第 9 课</span><div class="art"><img src="bai09/media/img/cover.png" alt=""></div><b class="zh">阳光总在风雨后</b><span class="py">Yángguāng zǒng zài fēngyǔ hòu</span><em>Vào học</em></a>
+<a class="card" href="bai10/index.html" style="--c:#957DAD"><span class="no">第 10 课</span><div class="art"><img src="bai10/media/img/cover.png" alt=""></div><b class="zh">幸福的标准</b><span class="py">Xìngfú de biāozhǔn</span><em>Vào học</em></a>
+<a class="card" href="bai11/index.html" style="--c:#B86C9F"><span class="no">第 11 课</span><div class="art"><img src="bai11/media/img/cover.png" alt=""></div><b class="zh">读书好，读好书，好读书</b><span class="py">Dú shū hǎo, dú hǎo shū, hào dú shū</span><em>Vào học</em></a>
+<a class="card" href="bai12/index.html" style="--c:#7E66A6"><span class="no">第 12 课</span><div class="art"><img src="bai12/media/img/cover.png" alt=""></div><b class="zh">用心发现世界</b><span class="py">Yòngxīn fāxiàn shìjiè</span><em>Vào học</em></a>
+<a class="card" href="bai13/index.html" style="--c:#5E8CC7"><span class="no">第 13 课</span><div class="art"><img src="bai13/media/img/cover.png" alt=""></div><b class="zh">喝着茶看京剧</b><span class="py">Hēzhe chá kàn jīngjù</span><em>Vào học</em></a>
+<a class="card" href="bai14/index.html" style="--c:#C9739A"><span class="no">第 14 课</span><div class="art"><img src="bai14/media/img/cover.png" alt=""></div><b class="zh">保护地球母亲</b><span class="py">Bǎohù dìqiú mǔqīn</span><em>Vào học</em></a>
+<a class="card" href="bai15/index.html" style="--c:#957DAD"><span class="no">第 15 课</span><div class="art"><img src="bai15/media/img/cover.png" alt=""></div><b class="zh">教育孩子的艺术</b><span class="py">Jiàoyù háizi de yìshù</span><em>Vào học</em></a>
+<a class="card" href="bai16/index.html" style="--c:#B86C9F"><span class="no">第 16 课</span><div class="art"><img src="bai16/media/img/cover.png" alt=""></div><b class="zh">生活可以更美好</b><span class="py">Shēnghuó kěyǐ gèng měihǎo</span><em>Vào học</em></a>
+<a class="card" href="bai17/index.html" style="--c:#7E66A6"><span class="no">第 17 课</span><div class="art"><img src="bai17/media/img/cover.png" alt=""></div><b class="zh">人与自然</b><span class="py">Rén yǔ zìrán</span><em>Vào học</em></a>
+<a class="card" href="bai18/index.html" style="--c:#5E8CC7"><span class="no">第 18 课</span><div class="art"><img src="bai18/media/img/cover.png" alt=""></div><b class="zh">科技与世界</b><span class="py">Kējì yǔ shìjiè</span><em>Vào học</em></a>
+<a class="card" href="bai19/index.html" style="--c:#C9739A"><span class="no">第 19 课</span><div class="art"><img src="bai19/media/img/cover.png" alt=""></div><b class="zh">生活的味道</b><span class="py">Shēnghuó de wèidào</span><em>Vào học</em></a>
+<a class="card" href="bai20/index.html" style="--c:#957DAD"><span class="no">第 20 课</span><div class="art"><img src="bai20/media/img/cover.png" alt=""></div><b class="zh">路上的风景</b><span class="py">Lùshang de fēngjǐng</span><em>Vào học</em></a>
+</main>
+<footer><b>TIẾNG TRUNG NHẬT ANH</b><span>0817716296</span><span>TikTok: ANH NHẬT DẠY TIẾNG TRUNG</span></footer>
+</div>
+<script>
+const stage = document.getElementById("stage");
+const fit = () => stage.style.transform = `translate(-50%,-50%) scale(${Math.min(innerWidth / 1600, innerHeight / 900)})`;
+addEventListener("resize", fit); fit();
+document.getElementById("fs").onclick = () => document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
+</script>
+</body>
+</html>

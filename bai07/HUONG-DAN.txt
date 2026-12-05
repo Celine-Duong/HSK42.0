@@ -1,0 +1,16 @@
+HSK4 · Bài 7 · 最好的医生是自己 (Bác sĩ tốt nhất là bản thân)
+
+MỞ BÀI: giải nén, bấm đúp index.html (nên dùng Google Chrome). Giữ nguyên cả thư mục.
+CHUYỂN TRANG: nút mũi tên, phím ← →.
+MỤC LỤC: nút "Mục lục" ở góc trái dưới; chọn khu, hoặc bấm ra ngoài / phím Esc để đóng.
+TRANG CHỦ 20 BÀI: bấm logo ở chân trang. Mỗi lần mở bài đều bắt đầu từ trang đầu, tim về 0.
+NGHE BÀI KHOÁ: phát / tạm dừng, lùi - tới 5 giây, kéo thanh để tua, chỉnh âm lượng.
+TỰ DỊCH: ẩn chữ Hán + pinyin, chỉ còn tiếng Việt; bấm vào câu để hiện lại.
+TỰ TÔ: ở slide từ mới, bấm chữ cần tập rồi bấm "Tự tô" (chữ tĩnh, không có ảnh động nét).
+BẢNG: ở slide từ mới, luyện dịch, kể lại... viết bằng chuột hoặc bấm "Gõ chữ".
+
+NỘI DUNG CẦN GIÁO VIÊN DUYỆT (soạn thêm, không có sẵn trong sách/PPT):
+- Bản dịch tiếng Việt bài khoá; đáp án mẫu các bài 练一练 và hỏi đáp bài khoá.
+- Câu hỏi nghe trước khi đọc, điền đoạn văn, đúng/sai, sắp xếp câu, vòng quay, 10 câu luyện dịch.
+- Hán Việt, phân tích bộ của từng chữ; một số cụm từ và ví dụ.
+- Trò "Chuyện tập thể thao" và "Phòng tư vấn sức khoẻ".

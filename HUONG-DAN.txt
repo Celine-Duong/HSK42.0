@@ -1,0 +1,2 @@
+HSK4 trọn bộ. Giải nén, bấm đúp index.html (nên dùng Google Chrome). Giữ nguyên cả thư mục.
+Trang chủ có 20 bài; bài đã soạn bấm vào được. Trong bài, bấm logo ở chân trang để về trang chủ.
